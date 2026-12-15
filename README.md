@@ -93,7 +93,7 @@ The analysis considers a lot size of 3,000 units and compares sample sizes of 5 
 - Batch acceptance and rejection decisions
 - Statistical inspection planning
 
-## Anuj Gupta
+## Author
 
 Anuj Gupta  
 Industrial and Production Engineering  
